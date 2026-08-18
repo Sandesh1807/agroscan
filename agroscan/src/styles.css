@@ -1,0 +1,130 @@
+:root {
+  --red: #e11d2e;
+  --black: #111111;
+  --gray-bg: #f5f5f4;
+  --border: #e2e2e0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #fff;
+  color: var(--black);
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 20px 20px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.header h1 span { color: var(--red); }
+
+.header p {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: var(--gray-bg);
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.badge.online { color: #1a7f37; }
+.badge.offline { color: var(--red); }
+
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+.capture-box {
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 32px 16px;
+  text-align: center;
+  background: var(--gray-bg);
+}
+
+.capture-box img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--black);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  width: 100%;
+}
+
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+  padding: 10px 16px;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.result-card {
+  margin-top: 20px;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.result-card.high { background: #e9f7ef; border: 1px solid #a9dfbf; }
+.result-card.low { background: #fdecea; border: 1px solid #f3b3ae; }
+
+.result-card h3 { margin: 0 0 4px; }
+.result-card .confidence { font-size: 13px; color: #555; }
+
+.queue-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.footer {
+  padding: 16px 20px;
+  font-size: 11px;
+  color: #999;
+  text-align: center;
+  border-top: 1px solid var(--border);
+}
+
+.footer .impossible { color: var(--red); }
